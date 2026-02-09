@@ -1,0 +1,154 @@
+.sup, .blue{
+    background-color: #3882f6;
+    color: white;
+ }
+ .sup{border-radius: 18%;
+    flex: none;
+}
+
+
+blockquote {
+    max-width: 60%;
+  font-style: italic;
+  /*border-left: 4px solid #3882f6;  visual highlight */
+  padding-left: 1rem;
+  margin: 1rem 0; /* space above/below */
+  color: black;
+}
+blockquote footer {
+    display: block;
+    text-align: right;    /* move author to the right */
+    margin-top: 0.5rem;   /* space between quote and name */
+    font-style: normal;
+}
+
+ a:link{
+    text-decoration: none;
+    color: grey;
+}
+ul{
+    font-size: small;
+    display: flex;
+    list-style-type: none;
+    margin: 0px;
+    padding:0px;
+    gap: 1rem;
+}
+
+ p{
+    font-weight: bold;
+    text-align: left;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+
+.foot, .h0, .h1{
+    background-color: #1f2937;
+    padding-left: 30px;
+    color: white;
+}
+
+.h0{
+    display: flex;
+    justify-content: space-between;
+}
+
+.h1{
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    font-family: roboto;
+    text-align: left;
+ }
+ .h1 p{
+    max-width: 60%;
+ }
+ 
+ .deck{/*
+    background-color: white;
+    color: black;*/
+    gap: 4%;
+    padding: 20px;
+    display: flex;
+
+ }
+ .card{
+    flex: 1 0 150px;  
+    aspect-ratio: 1 / 1; 
+    border-radius: 20%;
+    outline: blue solid 2px;
+    overflow: hidden;
+ }
+.card img{
+    width: 100%;
+    height: 100%;
+     object-fit: cover;
+ }
+ .cardp{
+    flex: 1 0 15%;  
+    aspect-ratio: 1 / 1; 
+    border-radius: 20%;
+    
+ }
+ .cardp > p{
+    margin-top: 2rem;
+    text-align: center;
+ }
+
+.upyourass{
+      
+    color: black;
+    background-color: lightgrey;
+    display: flex;
+    justify-content: center;
+}
+
+.foot{
+    padding: 3%;
+}
+
+.foff{
+
+    min-width: 100%;
+    font-size: 1em;
+    padding: 1rem;
+    background-color: white;
+    color: black;
+}
+.mega{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.bottom{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
+ .blue{
+    
+    display: flex;
+  max-width: 40%;
+  text-align: left;
+  justify-content: space-around;
+  align-items: center;  
+  border-radius: 8px;  
+    
+}
+.blue > p{
+    max-width: 50%;
+
+}
+.blue .sup{
+    outline: solid white;
+}
+/*
+.blue > div{
+    margin: 400px;
+}*/
